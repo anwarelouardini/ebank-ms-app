@@ -37,3 +37,6 @@ node_modules/
 
 ### macOS ###
 .DS_Store
+
+### Base H2 locale ###
+/data/
