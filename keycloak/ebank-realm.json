@@ -13,5 +13,24 @@
       { "name": "CLIENT", "description": "Dépose des demandes et consulte uniquement les siennes" },
       { "name": "CONSEILLER", "description": "Consulte et traite les demandes, accède au tableau de bord" }
     ]
-  }
+  },
+  "clients": [
+    {
+      "clientId": "ebank-front",
+      "name": "Front Angular",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": true,
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "rootUrl": "http://localhost:4200",
+      "redirectUris": ["http://localhost:4200/*"],
+      "webOrigins": ["http://localhost:4200"],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "http://localhost:4200/*"
+      }
+    }
+  ]
 }
