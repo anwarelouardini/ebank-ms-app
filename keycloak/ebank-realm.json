@@ -1,0 +1,17 @@
+{
+  "realm": "ebank",
+  "displayName": "E-Bank",
+  "enabled": true,
+  "sslRequired": "external",
+  "registrationAllowed": false,
+  "internationalizationEnabled": true,
+  "supportedLocales": ["fr"],
+  "defaultLocale": "fr",
+  "accessTokenLifespan": 300,
+  "roles": {
+    "realm": [
+      { "name": "CLIENT", "description": "Dépose des demandes et consulte uniquement les siennes" },
+      { "name": "CONSEILLER", "description": "Consulte et traite les demandes, accède au tableau de bord" }
+    ]
+  }
+}
